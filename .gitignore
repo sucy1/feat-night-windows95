@@ -1,0 +1,24 @@
+node_modules
+out
+.DS_Store
+
+/images*/
+/helper-images/
+
+dist
+!.github/images
+*.code-workspace
+*.pfx
+
+Microsoft.Trusted.Signing.Client*
+trusted-signing-metadata.json
+.env
+electron-windows-sign.log
+.npmrc
+guest-tools/**/*.EXE
+guest-tools/**/*.exe
+/.claude/scheduled_tasks.lock
+/.claude/worktrees/
+
+# Packed release images (uploaded to the private images release, never committed)
+/images_*.zip
